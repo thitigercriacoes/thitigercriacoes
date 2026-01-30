@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thitiger Criações - Impressão 3D Sustentável | EcoOlas Vagalume</title>
+    <meta name="description" content="Criações exclusivas em impressão 3D sustentável. Abajur EcoOlas Vagalume, Lustres, Suportes e muito mais. Santos, SP.">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0E2523;
+            --primary-medium: #1a4d47;
+            --primary-light: #2d6b5f;
+            --accent-beige: #F4EFE7;
+            --accent-white: #FFFFFF;
+            --green-eco: #52b788;
+            --green-light: #95d5b2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: var(--accent-white);
+            color: var(--primary-dark);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 70px;
+            height: 70px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 40px;
+            box-shadow: 3px 3px 15px rgba(0,0,0,0.3);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            50% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 1.5rem 2rem;
+            border-bottom: 3px solid var(--primary-dark);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-image {
+            width: 70px;
+            height: auto;
+        }
+
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 0.7rem;
+            color: var(--primary-medium);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--green-eco);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-medium));
+            padding: 4rem 2rem;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .eco-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(82, 183, 136, 0.2);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            color: var(--green-light);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            border: 2px solid var(--green-light);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            color: white;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .highlight {
+            color: var(--green-light);
+        }
+
+        .hero h1 span {
+            display: block;
+            font-weight: 300;
+            font-size: 0.5em;
+            margin-top: 1rem;
+            color: var(--accent-beige);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--accent-beige);
+            margin-bottom: 3rem;
+            max-width: 800px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1.2rem 3rem;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+            border: 3px solid #25d366;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1fb855;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--accent-beige);
+            border: 3px solid var(--accent-beige);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent-beige);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* Sections */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--green-eco);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--primary-medium);
+            margin: 2rem auto 4rem;
+            max-width: 700px;
+        }
+
+        /* Featured Product */
+        .featured-product {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-medium));
+            color: white;
+        }
+
+        .featured-product .section-title {
+            color: white;
+        }
+
+        .featured-product .section-title::after {
+            background: var(--green-eco);
+        }
+
+        .featured-product .section-subtitle {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .featured-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .featured-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .featured-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 3px solid var(--green-eco);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+        }
+
+        .featured-image:hover {
+            transform: scale(1.05);
+        }
+
+        .featured-image.large {
+            grid-column: 1 / -1;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .eco-label {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            background: var(--green-eco);
+            color: white;
+            padding: 0.8rem 1.3rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .featured-text h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-name {
+            color: var(--green-light);
+            display: block;
+            margin-top: 0.5rem;
+        }
+
+        .featured-text p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 2rem;
+            color: rgba(255,255,255,0.9);
+        }
+
+        .featured-specs {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+
+        .featured-specs h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--green-light);
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .color-variants {
+            margin: 2rem 0;
+        }
+
+        .color-variants h4 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--green-light);
+        }
+
+        .color-options {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .color-option {
+            padding: 0.8rem 1.5rem;
+            background: rgba(255,255,255,0.15);
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .color-option:hover {
+            background: rgba(255,255,255,0.25);
+        }
+
+        .featured-benefits {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .featured-benefits li {
+            padding: 1rem 0 1rem 3rem;
+            position: relative;
+        }
+
+        .featured-benefits li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 35px;
+            height: 35px;
+            background: var(--green-eco);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .btn-primary {
+            background: var(--green-eco);
+            color: white;
+            border: 3px solid var(--green-eco);
+        }
+
+        .btn-primary:hover {
+            background: var(--green-light);
+            transform: translateY(-3px);
+        }
+
+        /* Products Grid - ATUALIZADO COM FOTOS */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background: white;
+            border: 3px solid var(--accent-beige);
+            padding: 0;
+            border-radius: 10px;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card:hover {
+            border-color: var(--green-eco);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background: var(--accent-beige);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-content {
+            padding: 2rem;
+        }
+
+        .product-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+        }
+
+        .product-card p {
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: var(--primary-medium);
+        }
+
+        .product-specs {
+            background: var(--accent-beige);
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--primary-dark);
+        }
+
+        /* Sustainability */
+        .sustainability-section {
+            background: linear-gradient(135deg, var(--green-eco), var(--green-light));
+            color: white;
+        }
+
+        .sustainability-section .section-title {
+            color: white;
+        }
+
+        .sustainability-section .section-title::after {
+            background: white;
+        }
+
+        .sustainability-section .section-subtitle {
+            color: rgba(255,255,255,0.95);
+        }
+
+        .sustainability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+
+        .sustainability-card {
+            background: rgba(255,255,255,0.15);
+            padding: 2.5rem;
+            border-radius: 15px;
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.4s;
+        }
+
+        .sustainability-card:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-10px);
+        }
+
+        .sustainability-card .icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .sustainability-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .sustainability-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Stores */
+        .stores-section {
+            background: var(--accent-beige);
+        }
+
+        .store-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+
+        .store-card {
+            background: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 3px solid var(--primary-dark);
+            border-radius: 15px;
+            transition: all 0.4s;
+        }
+
+        .store-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .store-icon {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .store-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .store-card p {
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact-section {
+            background: var(--primary-dark);
+            color: white;
+        }
+
+        .contact-section .section-title {
+            color: white;
+        }
+
+        .contact-section .section-title::after {
+            background: var(--green-eco);
+        }
+
+        .contact-section .section-subtitle {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: var(--green-light);
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            margin-bottom: 2rem;
+        }
+
+        .contact-methods {
+            list-style: none;
+        }
+
+        .contact-methods li {
+            padding: 1.2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-methods .icon {
+            font-size: 1.8rem;
+        }
+
+        .contact-form {
+            background: rgba(255,255,255,0.1);
+            padding: 3rem;
+            border-radius: 15px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid rgba(255,255,255,0.3);
+            background: rgba(255,255,255,0.1);
+            color: white;
+            font-family: 'Open Sans', sans-serif;
+            border-radius: 5px;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--green-eco);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            padding: 4rem 2rem 2rem;
+            text-align: center;
+            border-top: 4px solid var(--green-eco);
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent-beige);
+            letter-spacing: 3px;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            font-size: 0.9rem;
+            color: var(--green-light);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 3rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--accent-beige);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer-links a:hover {
+            color: var(--green-eco);
+        }
+
+        .social-footer {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .social-footer a {
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--green-eco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-footer a:hover {
+            background: var(--green-eco);
+            transform: scale(1.1);
+        }
+
+        footer p {
+            color: rgba(244,239,231,0.7);
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .featured-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            .featured-gallery {
+                grid-template-columns: 1fr;
+            }
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .logo-image { width: 60px; }
+            .logo-text { font-size: 1.3rem; }
+            .nav-links { width: 100%; justify-content: center; gap: 1rem; font-size: 0.85rem; }
+            .hero { min-height: 70vh; }
+            section { padding: 4rem 1.5rem; }
+            .cta-buttons { flex-direction: column; }
+            .btn { width: 100%; }
+            .whatsapp-float { width: 60px; height: 60px; font-size: 35px; bottom: 20px; right: 20px; }
+            .products-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <a href="https://wa.me/5513996444610?text=Olá!%20Vim%20do%20site%20Thitiger!" class="whatsapp-float" target="_blank">💬</a>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img src="Thitiger_criações_10x10.png" alt="Thitiger Criações" class="logo-image">
+                <div>
+                    <div class="logo-text">THITIGER CRIAÇÕES</div>
+                    <div class="tagline">Ateliê do Futuro</div>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#destaque">EcoOlas Vagalume</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                <li><a href="#lojas">Lojas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="eco-badge">🌱 100% Sustentável</div>
+            <h1>IMPRESSÃO 3D <span class="highlight">SUSTENTÁVEL</span><span>De Ubatuba para o Brasil</span></h1>
+            <p>Transformamos ideias em realidade com tecnologia de ponta e responsabilidade ambiental. Cada peça é única, cada material é valorizado.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/5513996444610?text=Olá!%20Vim%20do%20site!" class="btn btn-whatsapp" target="_blank">💬 Falar no WhatsApp</a>
+                <a href="#produtos" class="btn btn-secondary">Ver Produtos</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-product" id="destaque">
+        <div class="featured-content">
+            <div class="featured-gallery">
+                <div class="featured-image large">
+                    <img src="EcoOlas_Vagalume_Verdelaranja.jpg" alt="EcoOlas Vagalume Verde Laranja Aceso">
+                    <div class="eco-label">♻️ Eco-Friendly</div>
+                </div>
+                <div class="featured-image">
+                    <img src="EcoOlas_Vagalume_rosalaranja.jpg" alt="EcoOlas Vagalume Rosa Laranja">
+                </div>
+                <div class="featured-image">
+                    <img src="Abajur_EcoOlas_Vagalume_rosaroxo.jpg" alt="EcoOlas Vagalume Rosa Roxo">
+                </div>
+            </div>
+            
+            <div class="featured-text">
+                <h2>Luminária<span class="product-name">EcoOlas Vagalume</span></h2>
+                <p>Design exclusivo que transforma ambientes! Combina tecnologia 3D com design orgânico. Textura ondulada cria efeitos de luz incríveis.</p>
+                
+                <div class="featured-specs">
+                    <h4>📐 Especificações</h4>
+                    <div class="specs-grid">
+                        <div>Altura: 26cm</div>
+                        <div>Largura: 15cm</div>
+                        <div>Base: 8,5cm</div>
+                        <div>Bivolt</div>
+                    </div>
+                </div>
+
+                <div class="color-variants">
+                    <h4>🎨 Variações</h4>
+                    <div class="color-options">
+                        <span class="color-option">🟢 Verde Vagalume</span>
+                        <span class="color-option">💚 Verde Laranja</span>
+                        <span class="color-option">🌸 Rosa Laranja</span>
+                        <span class="color-option">💜 Rosa Roxo</span>
+                        <span class="color-option">🎨 Personalize</span>
+                    </div>
+                </div>
+                
+                <ul class="featured-benefits">
+                    <li>Design orgânico exclusivo</li>
+                    <li>Efeito de luz único</li>
+                    <li>Material biodegradável</li>
+                    <li>Cores personalizáveis</li>
+                </ul>
+                
+                <a href="https://wa.me/5513996444610?text=Quero%20o%20EcoOlas%20Vagalume!" class="btn btn-primary" target="_blank">💬 Quero o Meu!</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos">
+        <h2 class="section-title">Nossos Produtos</h2>
+        <p class="section-subtitle">Criações exclusivas em impressão 3D sustentável</p>
+        
+        <div class="products-grid">
+            <!-- Lustre Pendente EcoOlas Champanhe -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="15x15_EcoOlas_champanhe_.png" alt="Lustre Pendente EcoOlas Champanhe">
+                </div>
+                <div class="product-content">
+                    <h3>🏮 Lustre Pendente EcoOlas</h3>
+                    <p>Design elegante e minimalista. Perfeito para ambientes modernos e aconchegantes.</p>
+                    <div class="product-specs">
+                        📏 15cm circunferência x 18cm altura<br>
+                        🎨 Cor Champanhe disponível
+                    </div>
+                    <a href="https://wa.me/5513996444610?text=Quero%20o%20Lustre%20EcoOlas!" class="btn btn-primary" target="_blank">Consultar</a>
+                </div>
+            </div>
+
+            <!-- Lustre Colorido -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Lustre_Pendente_EcoOlas_Cores.jpg" alt="Lustre Pendente EcoOlas Colorido">
+                </div>
+                <div class="product-content">
+                    <h3>🌈 Lustre Pendente Colorido</h3>
+                    <p>Luminária de teto com efeito visual impressionante. Ideal para salas e quartos.</p>
+                    <div class="product-specs">
+                        💡 Efeito de luz diferenciado<br>
+                        🎨 Diversas cores disponíveis
+                    </div>
+                    <a href="https://wa.me/5513996444610?text=Quero%20o%20Lustre%20Colorido!" class="btn btn-primary" target="_blank">Consultar</a>
+                </div>
+            </div>
+
+            <!-- Molde Hambúrguer -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Molde_para_Hamburguer.png" alt="Molde para Hambúrguer">
+                </div>
+                <div class="product-content">
+                    <h3>🍔 Molde para Hambúrguer</h3>
+                    <p>Faça hambúrgueres perfeitos e uniformes. Prático e durável para uso diário.</p>
+                    <div class="product-specs">
+                        📏 Hambúrgueres de 12cm diâmetro<br>
+                        📐 Até 3cm de altura<br>
+                        🧼 Fácil de limpar
+                    </div>
+                    <a href="https://wa.me/5513996444610?text=Quero%20o%20Molde%20Hambúrguer!" class="btn btn-primary" target="_blank">Comprar</a>
+                </div>
+            </div>
+
+            <!-- Suporte Cachorro -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Suporte_de_celular_Cachorro_Pacho.jpg" alt="Suporte Celular Cachorro Pancho">
+                </div>
+                <div class="product-content">
+                    <h3>🐶 Suporte Cachorro Pancho</h3>
+                    <p>Suporte de celular super fofo! Design de cachorrinho que segura seu celular com estilo.</p>
+                    <div class="product-specs">
+                        📏 7cm altura<br>
+                        📱 Compatível com todos celulares<br>
+                        🎨 Cores personalizáveis
+                    </div>
+                    <a href="https://wa.me/5513996444610?text=Quero%20o%20Suporte%20Cachorro!" class="btn btn-primary" target="_blank">Comprar</a>
+                </div>
+            </div>
+
+            <!-- Suporte Gatinho -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="Suporte_de_celular_Gatinho_Pancho.jpg" alt="Suporte Celular Gatinho Pancho">
+                </div>
+                <div class="product-content">
+                    <h3>🐱 Suporte Gatinho Pancho</h3>
+                    <p>Suporte de celular com design de gatinho. Perfeito para sua mesa de trabalho ou criado-mudo.</p>
+                    <div class="product-specs">
+                        📏 7cm altura<br>
+                        📱 Compatível com todos celulares<br>
+                        🎨 Cores personalizáveis
+                    </div>
+                    <a href="https://wa.me/5513996444610?text=Quero%20o%20Suporte%20Gatinho!" class="btn btn-primary" target="_blank">Comprar</a>
+                </div>
+            </div>
+
+            <!-- Design Personalizado -->
+            <div class="product-card">
+                <div class="product-content">
+                    <span class="product-icon">🎨</span>
+                    <h3>Design Personalizado</h3>
+                    <p>Criações únicas sob medida. Transformamos sua ideia em realidade com precisão milimétrica.</p>
+                    <a href="https://wa.me/5513996444610?text=Quero%20design%20personalizado!" class="btn btn-primary" target="_blank">Orçamento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sustainability-section" id="sustentabilidade">
+        <h2 class="section-title">Sustentabilidade em Cada Camada</h2>
+        <p class="section-subtitle">Impressão 3D: zero desperdício, máxima criatividade</p>
+        
+        <div class="sustainability-grid">
+            <div class="sustainability-card">
+                <span class="icon">♻️</span>
+                <h3>Reciclagem Total</h3>
+                <p>Sobras viram novos projetos. Zero desperdício.</p>
+            </div>
+            <div class="sustainability-card">
+                <span class="icon">🌍</span>
+                <h3>Sob Demanda</h3>
+                <p>Produção apenas quando solicitada.</p>
+            </div>
+            <div class="sustainability-card">
+                <span class="icon">🔋</span>
+                <h3>Eficiência</h3>
+                <p>Menos energia, produção local.</p>
+            </div>
+            <div class="sustainability-card">
+                <span class="icon">🌱</span>
+                <h3>Eco-Friendly</h3>
+                <p>PLA biodegradável de origem vegetal.</p>
+            </div>
+            <div class="sustainability-card">
+                <span class="icon">📦</span>
+                <h3>Descarte Consciente</h3>
+                <p>Orientações de reciclagem incluídas.</p>
+            </div>
+            <div class="sustainability-card">
+                <span class="icon">💚</span>
+                <h3>Impacto Positivo</h3>
+                <p>Produção limpa e sustentável.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stores-section" id="lojas">
+        <h2 class="section-title">Nossas Lojas</h2>
+        <p class="section-subtitle">Compre nas principais plataformas</p>
+        
+        <div class="store-links">
+            <div class="store-card">
+                <span class="store-icon">🛍️</span>
+                <h3>Shopee</h3>
+                <p>Ofertas exclusivas e frete grátis</p>
+                <a href="https://shopee.com.br/shop/1696942042" target="_blank" class="btn btn-primary">Visitar Shopee</a>
+            </div>
+            <div class="store-card">
+                <span class="store-icon">🛒</span>
+                <h3>Mercado Livre</h3>
+                <p>Garantia e envio rápido</p>
+                <a href="https://produto.mercadolivre.com.br/MLB-4432591037" target="_blank" class="btn btn-primary">Visitar ML</a>
+            </div>
+            <div class="store-card">
+                <span class="store-icon">📸</span>
+                <h3>Instagram</h3>
+                <p>Lançamentos e bastidores</p>
+                <a href="https://www.instagram.com/thitiger_criacoes" target="_blank" class="btn btn-primary">Seguir</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+        <h2 class="section-title">Fale Conosco</h2>
+        <p class="section-subtitle">Vamos transformar sua ideia em realidade!</p>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Entre em Contato</h3>
+                <p>Estamos em Ubatuba, SP, prontos para criar algo incrível com você.</p>
+                <ul class="contact-methods">
+                    <li><span class="icon">💬</span> (13) 99644-4610</li>
+                    <li><span class="icon">📸</span> @thitiger_criacoes</li>
+                    <li><span class="icon">🌐</span> Ubatuba, SP</li>
+                    <li><span class="icon">⏰</span> Seg-Sex 9h-18h</li>
+                </ul>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label>Nome</label>
+                    <input type="text" required placeholder="Seu nome">
+                </div>
+                <div class="form-group">
+                    <label>E-mail</label>
+                    <input type="email" required placeholder="seu@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Telefone</label>
+                    <input type="tel" placeholder="(00) 00000-0000">
+                </div>
+                <div class="form-group">
+                    <label>Mensagem</label>
+                    <textarea required placeholder="Conte sobre seu projeto..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">THITIGER CRIAÇÕES</div>
+        <div class="footer-tagline">Ateliê do Futuro • Impressão 3D Sustentável</div>
+        <div class="footer-links">
+            <a href="#home">Início</a>
+            <a href="#destaque">EcoOlas</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sustentabilidade">Sustentabilidade</a>
+            <a href="#lojas">Lojas</a>
+            <a href="#contato">Contato</a>
+        </div>
+        <div class="social-footer">
+            <a href="https://www.instagram.com/thitiger_criacoes" target="_blank">📸</a>
+            <a href="https://shopee.com.br/shop/1696942042" target="_blank">🛍️</a>
+            <a href="https://produto.mercadolivre.com.br/MLB-4432591037" target="_blank">🛒</a>
+            <a href="https://wa.me/5513996444610" target="_blank">💬</a>
+        </div>
+        <p>&copy; 2026 Thitiger Criações | Impressão 3D Sustentável | Ubatuba, SP</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.open('https://wa.me/5513996444610?text=Novo%20contato%20do%20site!', '_blank');
+            this.reset();
+            alert('Redirecionando para WhatsApp!');
+        });
+    </script>
+</body>
+</html>
